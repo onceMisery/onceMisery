@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-24T12:14:13+00:00",
-  "window": "2025-12-24 .. 2026-12-24",
+  "updated": "2026-12-25T12:00:03+00:00",
+  "window": "2025-12-25 .. 2026-12-25",
   "login": "onceMisery",
-  "repos": 99,
+  "repos": 100,
   "followers": 6,
-  "active_repos": 55,
+  "active_repos": 56,
   "stars": 28,
-  "prs": 101,
+  "prs": 102,
   "merged": 72,
   "apache_prs": 7,
   "dbx_prs": 56
